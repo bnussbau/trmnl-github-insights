@@ -28,6 +28,10 @@
       {% if custom_view == 'latest_issue' %}
         {% render 'latest_issue_column' with latest_issue: latest_issue, max_height: '320' %}
       {% endif %}
+
+      {% if custom_view == 'latest_pr' %}
+        {% render 'latest_pr_column' with latest_pr: latest_pr, max_height: '320' %}
+      {% endif %}
     </div>
   </div>
 </div>
