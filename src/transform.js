@@ -30,6 +30,18 @@ function transform(input) {
     },
     IDX_3: {
       total_count: pr.total_count,
+      items: (pr.items || []).slice(0, 1).map(function (i) {
+        return {
+          title: i.title,
+          body_html: i.body_html,
+          number: i.number,
+          author: i.user && i.user.login,
+          draft: i.draft,
+          created_at: i.created_at,
+          updated_at: i.updated_at,
+          html_url: i.html_url,
+        };
+      }),
     },
   };
 }

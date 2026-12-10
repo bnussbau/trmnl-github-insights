@@ -30,6 +30,7 @@ custom_fields:
   options:
   - Changelog: changelog
   - Latest Issue: latest_issue
+  - Latest PR: latest_pr
   help_text: Select the view to display in the secondary column
 name: Github Repo Insights
 refresh_interval: 1440
